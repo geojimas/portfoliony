@@ -14,15 +14,15 @@
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@eslint-react/eslint-plugin": "^5.30.5",
+    "@eslint-react/eslint-plugin": "^5.30.8",
     "@eslint/js": "^10.0.1",
     "@tailwindcss/vite": "^4.3.5",
-    "@vitejs/plugin-react": "^6.3.0",
-    "eslint": "^10.15.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "eslint": "^10.16.0",
     "eslint-plugin-react-refresh": "^0.5.8",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "tailwindcss": "^4.3.5",
-    "vite": "^8.3.8",
+    "vite": "^8.4.1",
     "vite-imagetools": "^12.0.2"
   }
 }
