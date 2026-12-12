@@ -1,3 +1,4 @@
+import { LogosClaude } from './techs/Claude'
 import { LogosCodex } from './techs/Codex'
 import { LogosCopilot } from './techs/Copilot'
 import { LogosDocker } from './techs/Docker.jsx'
@@ -43,8 +44,9 @@ const groups = [
     id: 4,
     title: 'AI tools',
     skills: [
-      { name: 'Copilot', Icon: LogosCopilot },
+      { name: 'Claude', Icon: LogosClaude },
       { name: 'Codex', Icon: LogosCodex },
+      { name: 'Copilot', Icon: LogosCopilot },
       { name: 'OpenCode', Icon: LogosOpenCode },
     ],
   },
