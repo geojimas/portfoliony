@@ -27,6 +27,7 @@ const groups = [
     skills: [
       { name: 'Vue', Icon: LogosVue },
       { name: 'React', Icon: LogosReact },
+      { name: 'Tailwind CSS', Icon: LogosTailwindcssIcon },
       { name: 'Node.js', Icon: LogosNodejsIcon },
     ],
   },
@@ -35,7 +36,6 @@ const groups = [
     title: 'Build and tools',
     skills: [
       { name: 'Vite', Icon: LogosVitejs },
-      { name: 'Tailwind CSS', Icon: LogosTailwindcssIcon },
       { name: 'Docker', Icon: LogosDocker },
       { name: 'Git', Icon: LogosGitIcon },
     ],
