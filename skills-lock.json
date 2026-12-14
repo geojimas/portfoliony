@@ -1,10 +1,10 @@
 {
   "skills": {
-    "code-review": {
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
-      "computedHash": "0754aabfc90c431bd4c6136283c4f950deaec881673747d2e4ea01c5d6081e39",
-      "skillPath": "skills/engineering/code-review/SKILL.md",
-      "source": "mattpocock/skills",
+    "caveman-review": {
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "computedHash": "ed0ca7dd9dc0df09f5858ff6fa8f7aacdd061425d377f9dc459d6e639c5f3de5",
+      "skillPath": "skills/caveman-review/SKILL.md",
+      "source": "JuliusBrussee/caveman",
       "sourceType": "github"
     },
     "frontend-design": {
@@ -12,6 +12,13 @@
       "computedHash": "83485963700bcf11d5bf78118facb301676b69d918fee2e45a95e7f1a2840f6c",
       "skillPath": "skills/frontend-design/SKILL.md",
       "source": "anthropics/skills",
+      "sourceType": "github"
+    },
+    "web-design-guidelines": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "dcad4aa09501e5a705aea821b0f282d24de46872fb0e402d7d109c6c8c019586",
+      "skillPath": "skills/web-design-guidelines/SKILL.md",
+      "source": "vercel-labs/agent-skills",
       "sourceType": "github"
     }
   },
