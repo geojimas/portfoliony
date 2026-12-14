@@ -1,6 +1,5 @@
-@import 'tailwindcss' source(none);
-@source '../index.html';
-@source './**/*.{js,jsx}';
+@import 'tailwindcss';
+@source not '../.agents';
 
 @theme {
   --font-sans: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
