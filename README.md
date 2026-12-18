@@ -1,19 +1,18 @@
-# My Personal Website
+# Dimitris Georgiadis — Portfolio
 
-## Project Setup
+Personal portfolio for Dimitris Georgiadis, Front-End Developer. Built with React 19, Vite, and Tailwind CSS 4, and deployed on Vercel.
+
+## Setup
 
 ```sh
 npm install
 ```
 
-### Compile and Hot-Reload for Development
+## Scripts
 
 ```sh
-npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
+npm run dev      # start the dev server at http://localhost:3000
+npm run build    # build for production into dist/
+npm run preview  # preview the production build
+npm run lint     # run ESLint with auto-fix
 ```
