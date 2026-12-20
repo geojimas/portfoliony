@@ -14,25 +14,11 @@
       "source": "anthropics/skills",
       "sourceType": "github"
     },
-    "retro": {
-      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
-      "computedHash": "b8a9784599cae6ee8fcb214ae02ed857a1b36503ea1bc82bbe9fd8c149a87aaf",
-      "skillPath": "skills/engineering/retro/SKILL.md",
-      "source": "mattpocock/skills",
-      "sourceType": "github"
-    },
     "web-design-guidelines": {
       "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
       "computedHash": "dcad4aa09501e5a705aea821b0f282d24de46872fb0e402d7d109c6c8c019586",
       "skillPath": "skills/web-design-guidelines/SKILL.md",
       "source": "vercel-labs/agent-skills",
-      "sourceType": "github"
-    },
-    "writing-for-agents": {
-      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
-      "computedHash": "e79a2476b2417b228922453478d9505a6b9af19f3a412e560728ce62ed3555ca",
-      "skillPath": "skills/productivity/writing-for-agents/SKILL.md",
-      "source": "mattpocock/skills",
       "sourceType": "github"
     }
   },

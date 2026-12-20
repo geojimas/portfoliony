@@ -16,3 +16,9 @@ npm run build    # build for production into dist/
 npm run preview  # preview the production build
 npm run lint     # run ESLint with auto-fix
 ```
+
+## Agent docs
+
+- [`AGENTS.md`](./AGENTS.md) — instructions for coding agents, including the request-to-skill map.
+- `CLAUDE.md` — points Claude Code at `AGENTS.md`.
+- `.agents/skills/` — project skills tracked in `skills-lock.json`. OpenCode discovers them natively and auto-invokes from each `description`; the `AGENTS.md` map routes common requests in any harness.
